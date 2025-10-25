@@ -1,0 +1,39 @@
+.book-rating {
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+}
+
+.book-rating.small {
+  gap: 0.125rem;
+}
+
+.book-rating.large {
+  gap: 0.375rem;
+}
+
+.star {
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.star.interactive:hover {
+  transform: scale(1.1);
+}
+
+.star.filled {
+  fill: #ffc107;
+  color: #ffc107;
+}
+
+.star.empty {
+  fill: #e9ecef;
+  color: #e9ecef;
+}
+
+.rating-text {
+  margin-left: 0.5rem;
+  font-size: 0.9rem;
+  color: #666;
+  font-weight: 500;
+}
